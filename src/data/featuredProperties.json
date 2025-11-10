@@ -1,0 +1,63 @@
+
+[
+  {
+    "price": "$815,000",
+    "title": "Archer House",
+    "address": "148-37 88th Ave, Jamaica, CA 11435",
+    "bed": 4,
+    "bath": 3,
+    "area": 2660,
+    "tags": ["For Rent", "FEATURED"],
+    "images": [
+      "/home-1.jpg",
+      "/home-2.jpg",
+      "/home-3.jpg",
+      "/home-4.jpg"
+    ]
+  },
+  {
+    "price": "$815,000",
+    "title": "Villa One Hyde Park",
+    "address": "148-37 88th Ave, Jamaica, CA 96162",
+    "bed": 4,
+    "bath": 3,
+    "area": 2660,
+    "tags": ["For Sale"],
+    "images": [
+      "/home-2.jpg",
+      "/home-3.jpg",
+      "/home-4.jpg",
+      "/home-1.jpg"
+    ]
+  },
+    {
+    "price": "$815,000",
+    "title": "Home Pitt Street",
+    "address": "148-37 88th Ave, Jamaica, CA 96162",
+    "bed": 4,
+    "bath": 3,
+    "area": 2660,
+    "tags": ["For Sale"],
+    "images": [
+      "/home-3.jpg",
+      "/home-4.jpg",
+      "/home-1.jpg",
+      "/home-2.jpg"
+    ]
+  },
+    {
+    "price": "$815,000",
+    "title": "Villa One Hyde Park",
+    "address": "148-37 88th Ave, Jamaica, CA 96162",
+    "bed": 4,
+    "bath": 3,
+    "area": 2660,
+    "tags": ["For Sale"],
+    "images": [
+      "/home-4.jpg",
+      "/home-1.jpg",
+      "/home-2.jpg",
+      "/home-3.jpg"
+    ]
+  }
+]
