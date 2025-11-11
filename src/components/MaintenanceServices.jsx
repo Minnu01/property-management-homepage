@@ -1,12 +1,7 @@
 import React, { useEffect } from "react";
 import maintenanceServices from "../data/maintenanceServices";
-import WOW from "wowjs";
 
 const MaintenanceServices = () => {
-
-  useEffect(() => {
-    new WOW.WOW().init();
-  }, []);
 
   return (
     <section className="maintenance-section text-center">
